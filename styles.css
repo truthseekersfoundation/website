@@ -1,0 +1,972 @@
+/* ==========================================================================
+   Truth Seekers Foundation — Clean Static Charity Website
+   Brand Palette: Royal Sapphire (#133163), Burnished Gold (#C7993C), Cream (#FBF6EA)
+   ========================================================================== */
+
+:root {
+  --navy: #133163;
+  --navy-deep: #0E2347;
+  --navy-soft: #1B4280;
+  --gold: #C7993C;
+  --gold-bright: #E5B957;
+  --gold-dark: #9B701E;
+  --cream: #FBF6EA;
+  --cream-dark: #F3EAD5;
+  --white: #FFFFFF;
+  --ink: #182336;
+  --muted: #4D5B72;
+  --border: #E2D5B7;
+  --radius: 14px;
+  --shadow: 0 10px 28px rgba(19, 49, 99, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Lora", Georgia, "Times New Roman", serif;
+  color: var(--navy);
+  margin: 0 0 0.5rem 0;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 1rem 0;
+}
+
+a {
+  color: var(--navy);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Top Charity Strip ---------- */
+.top-bar {
+  background: var(--navy-deep);
+  color: #DCE6F5;
+  font-size: 0.82rem;
+  border-bottom: 1px solid rgba(229, 185, 87, 0.28);
+}
+
+.top-bar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 24px;
+  flex-wrap: wrap;
+}
+
+.top-bar a {
+  color: var(--gold-bright);
+  font-weight: 700;
+}
+
+.top-bar a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 14px 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-emblem {
+  height: 36px;
+  width: auto;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-title {
+  font-family: "Lora", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--navy);
+}
+
+.brand-sub {
+  font-size: 0.74rem;
+  color: var(--gold-dark);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.nav-links a:not(.btn) {
+  color: var(--ink);
+  transition: color 0.15s ease;
+}
+
+.nav-links a:not(.btn):hover {
+  color: var(--gold-dark);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 24px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  text-align: center;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-sm {
+  padding: 9px 18px;
+  font-size: 0.86rem;
+}
+
+.btn-gold {
+  background: var(--gold-bright);
+  color: var(--navy-deep);
+  border-color: var(--gold-bright);
+  box-shadow: 0 6px 18px rgba(199, 153, 60, 0.25);
+}
+
+.btn-gold:hover {
+  background: #F0C869;
+}
+
+.btn-navy {
+  background: var(--navy);
+  color: var(--white);
+  border-color: var(--navy);
+}
+
+.btn-navy:hover {
+  background: var(--navy-soft);
+}
+
+.btn-outline-light {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: var(--white);
+}
+
+.btn-outline-navy {
+  background: transparent;
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+.btn-outline-navy:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 60%, #1B427E 100%);
+  color: var(--white);
+  padding: 68px 0 74px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--gold-bright);
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  color: var(--white);
+  font-size: clamp(2.3rem, 4.4vw, 3.4rem);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.gold-accent {
+  color: var(--gold-bright);
+}
+
+.hero-lead {
+  font-size: 1.08rem;
+  color: #E3ECF8;
+  max-width: 580px;
+  margin-bottom: 28px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.hero-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #C7D7EE;
+}
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-card {
+  background: var(--cream);
+  color: var(--ink);
+  border: 2px solid var(--gold);
+  border-radius: 18px;
+  padding: 16px;
+  max-width: 310px;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.35);
+  position: relative;
+}
+
+.new-badge {
+  position: absolute;
+  top: -12px;
+  right: 16px;
+  background: var(--gold-bright);
+  color: var(--navy-deep);
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 5px 12px;
+  border-radius: 999px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+.hero-book-img {
+  border-radius: 10px;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+}
+
+.hero-card-caption {
+  text-align: center;
+  padding-top: 12px;
+}
+
+.hero-card-caption strong {
+  display: block;
+  font-family: "Lora", Georgia, serif;
+  color: var(--navy);
+  font-size: 1.02rem;
+}
+
+.hero-card-caption span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ---------- Impact Strip ---------- */
+.impact-strip {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 36px 0;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+
+.impact-num {
+  font-family: "Lora", Georgia, serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.1;
+}
+
+.impact-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--gold-dark);
+  margin-top: 4px;
+}
+
+.impact-note {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* ---------- Sections ---------- */
+.section {
+  padding: 72px 0;
+}
+
+.section-cream {
+  background: var(--cream);
+}
+
+.section-white {
+  background: var(--white);
+}
+
+.section-navy {
+  background: linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+  color: var(--white);
+}
+
+.section-head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 42px;
+}
+
+.section-head h2 {
+  font-size: clamp(1.8rem, 3vw, 2.35rem);
+  margin-bottom: 12px;
+}
+
+.section-head p {
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.section-head-light h2 {
+  color: var(--white);
+}
+
+.section-head-light p {
+  color: #D7E4F5;
+}
+
+.section-kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--gold-dark);
+  margin-bottom: 8px;
+}
+
+.kicker-gold {
+  color: var(--gold-bright);
+}
+
+/* ---------- Featured Book ---------- */
+.featured-book {
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: 18px;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 34px;
+  align-items: center;
+  box-shadow: var(--shadow);
+  margin-bottom: 32px;
+}
+
+.featured-cover img {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 24px rgba(19, 49, 99, 0.14);
+}
+
+.pill-navy {
+  display: inline-block;
+  background: var(--navy);
+  color: var(--gold-bright);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.featured-body h3 {
+  font-size: 1.75rem;
+  margin-bottom: 6px;
+}
+
+.featured-sub {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  margin-bottom: 14px;
+}
+
+.featured-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+/* ---------- Catalog Grid ---------- */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.book-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow);
+}
+
+.book-thumb-box {
+  background: var(--cream-dark);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 220px;
+}
+
+.book-thumb-box img {
+  max-height: 180px;
+  width: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+}
+
+.zoya-box {
+  background: linear-gradient(135deg, var(--navy) 0%, #1F4D91 100%);
+  padding: 24px;
+}
+
+.zoya-badge {
+  border: 2px solid var(--gold-bright);
+  border-radius: 10px;
+  padding: 20px 16px;
+  text-align: center;
+  color: var(--white);
+}
+
+.zoya-badge span {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--gold-bright);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.zoya-badge strong {
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+
+.book-card-body {
+  padding: 20px;
+  flex: 1;
+}
+
+.book-tag {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold-dark);
+}
+
+.book-card-body h4 {
+  font-size: 1.15rem;
+  margin: 4px 0 8px;
+}
+
+.book-card-body p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ---------- TSKids Banner ---------- */
+.tskids-banner {
+  background: var(--navy);
+  color: var(--white);
+  border: 2px solid var(--gold);
+  border-radius: 16px;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.tskids-banner .btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.tskids-medallions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.tskids-medallions img {
+  width: 68px;
+  height: 68px;
+}
+
+.tskids-banner-text h4 {
+  color: var(--gold-bright);
+  font-size: 1.18rem;
+  margin-bottom: 4px;
+}
+
+.tskids-banner-text p {
+  color: #DCE7F7;
+  font-size: 0.93rem;
+  margin: 0;
+}
+
+/* ---------- India Sponsorship Tiers ---------- */
+.tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 34px;
+}
+
+.tier-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(229, 185, 87, 0.32);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  position: relative;
+}
+
+.tier-featured {
+  background: rgba(255, 255, 255, 0.13);
+  border: 2px solid var(--gold-bright);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25);
+}
+
+.tier-badge {
+  position: absolute;
+  top: -12px;
+  left: 24px;
+  background: var(--gold-bright);
+  color: var(--navy-deep);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.tier-amount {
+  font-family: "Lora", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold-bright);
+  margin-bottom: 8px;
+}
+
+.tier-amount span {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #DCE6F5;
+}
+
+.tier-card h4 {
+  color: var(--white);
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.tier-card p {
+  color: #D7E4F5;
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+/* ---------- Donate Panel ---------- */
+.donate-panel {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(229, 185, 87, 0.35);
+  border-radius: 16px;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.donate-panel h3 {
+  color: var(--white);
+  font-size: 1.45rem;
+  margin-bottom: 10px;
+}
+
+.donate-panel p {
+  color: #DCE7F7;
+  margin-bottom: 20px;
+}
+
+.donate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.transparency-box {
+  background: rgba(14, 35, 71, 0.72);
+  border: 1px solid rgba(229, 185, 87, 0.3);
+  border-radius: 12px;
+  padding: 20px;
+  font-size: 0.86rem;
+  color: #D5E2F4;
+}
+
+.transparency-box strong {
+  color: var(--gold-bright);
+}
+
+.transparency-box ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.transparency-box li {
+  margin-bottom: 6px;
+}
+
+/* ---------- Library & Archive ---------- */
+.two-col-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.info-card {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 30px;
+}
+
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.info-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.text-link {
+  font-weight: 700;
+  color: var(--navy);
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 2px;
+}
+
+.text-link:hover {
+  color: var(--gold-dark);
+}
+
+/* ---------- Governance & Contact ---------- */
+.gov-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.gov-card, .contact-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: var(--shadow);
+}
+
+.gov-card h3, .contact-card h3 {
+  font-size: 1.45rem;
+  margin-bottom: 12px;
+}
+
+.gov-card p, .contact-card p {
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.gov-list {
+  margin: 18px 0 22px;
+  display: grid;
+  gap: 12px;
+}
+
+.gov-list dt {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-dark);
+}
+
+.gov-list dd {
+  margin: 2px 0 0;
+  font-size: 0.94rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.contact-list {
+  margin: 20px 0 24px;
+  display: grid;
+  gap: 14px;
+}
+
+.contact-row {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+
+.contact-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gold-dark);
+  margin-bottom: 2px;
+}
+
+.contact-row a {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--navy);
+  word-break: break-word;
+}
+
+.contact-row a:hover {
+  text-decoration: underline;
+}
+
+.contact-logo-wrap {
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.contact-logo-wrap img {
+  height: 54px;
+  width: auto;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--navy-deep);
+  color: #C7D6EC;
+  padding: 34px 0;
+  border-top: 3px solid var(--gold);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-brand img {
+  height: 32px;
+}
+
+.footer-brand strong {
+  display: block;
+  color: var(--white);
+  font-size: 0.95rem;
+}
+
+.footer-brand span {
+  font-size: 0.8rem;
+  color: #AFC3E0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.footer-links a {
+  color: var(--gold-bright);
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  width: 100%;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #8EA7CC;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 920px) {
+  .hero-grid,
+  .featured-book,
+  .donate-panel,
+  .two-col-cards,
+  .gov-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-grid,
+  .tiers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tskids-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .featured-cover {
+    max-width: 240px;
+    margin: 0 auto;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    padding: 48px 0 56px;
+  }
+
+  .section {
+    padding: 52px 0;
+  }
+
+  .impact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-book,
+  .donate-panel,
+  .gov-card,
+  .contact-card,
+  .info-card {
+    padding: 22px;
+  }
+}
