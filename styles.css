@@ -700,6 +700,44 @@ img {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
+  margin-bottom: 18px;
+}
+
+.bank-box {
+  background: rgba(14, 35, 71, 0.78);
+  border: 1px solid rgba(229, 185, 87, 0.42);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.bank-box-title {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold-bright);
+  margin-bottom: 10px;
+}
+
+.bank-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 18px;
+}
+
+.bank-grid span {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #AFC3E0;
+}
+
+.bank-grid strong {
+  display: block;
+  font-size: 0.96rem;
+  color: var(--white);
+  font-weight: 700;
 }
 
 .transparency-box {
